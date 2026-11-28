@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:13:21.316623+00:00",
+  "generated_at": "2026-11-28T23:27:05.462776+00:00",
   "probe": "https://www.gstatic.com/generate_204",
   "tcp_timeout": 4.0,
   "real_timeout": 8,
@@ -27,9 +27,9 @@
       "dropped_by_cap": 0
     },
     "DE": {
-      "total": 18,
-      "tcp_alive": 17,
-      "ok": 15,
+      "total": 21,
+      "tcp_alive": 21,
+      "ok": 17,
       "unsupported": 1,
       "dropped_by_cap": 0
     },
@@ -48,21 +48,21 @@
       "dropped_by_cap": 0
     },
     "FI": {
-      "total": 5,
+      "total": 6,
       "tcp_alive": 4,
       "ok": 4,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "FR": {
-      "total": 20,
-      "tcp_alive": 20,
+      "total": 19,
+      "tcp_alive": 19,
       "ok": 19,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "GB": {
-      "total": 7,
+      "total": 9,
       "tcp_alive": 3,
       "ok": 1,
       "unsupported": 0,
@@ -76,10 +76,10 @@
       "dropped_by_cap": 0
     },
     "IR": {
-      "total": 1,
-      "tcp_alive": 0,
+      "total": 2,
+      "tcp_alive": 2,
       "ok": 0,
-      "unsupported": 0,
+      "unsupported": 1,
       "dropped_by_cap": 0
     },
     "KZ": {
@@ -90,8 +90,8 @@
       "dropped_by_cap": 0
     },
     "NL": {
-      "total": 59,
-      "tcp_alive": 57,
+      "total": 58,
+      "tcp_alive": 54,
       "ok": 50,
       "unsupported": 0,
       "dropped_by_cap": 4
@@ -104,7 +104,7 @@
       "dropped_by_cap": 0
     },
     "RU": {
-      "total": 9,
+      "total": 10,
       "tcp_alive": 9,
       "ok": 4,
       "unsupported": 0,
@@ -118,21 +118,21 @@
       "dropped_by_cap": 0
     },
     "UNKNOWN": {
-      "total": 11,
-      "tcp_alive": 11,
-      "ok": 10,
-      "unsupported": 0,
-      "dropped_by_cap": 0
-    },
-    "US": {
       "total": 15,
       "tcp_alive": 15,
       "ok": 14,
       "unsupported": 0,
       "dropped_by_cap": 0
+    },
+    "US": {
+      "total": 17,
+      "tcp_alive": 17,
+      "ok": 15,
+      "unsupported": 0,
+      "dropped_by_cap": 0
     }
   },
   "all_ok": 50,
-  "all_dropped_by_cap": 74,
-  "unsupported_total": 1
+  "all_dropped_by_cap": 81,
+  "unsupported_total": 2
 }
