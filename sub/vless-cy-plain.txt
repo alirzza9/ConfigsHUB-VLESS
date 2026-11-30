@@ -1,2 +1,1 @@
-vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@2.56.120.58:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=addons.mozilla.org&fp=edge&pbk=6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U&sid=fa25a553&type=tcp&headerType=none#Alirzza🇨🇾
 vless://c086ebf9-79b8-4da8-aaf0-3d243dc945ee@45.15.169.84:777?encryption=none&security=reality&sni=it.nvidia.com&pbk=kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo&sid=06c60aeaf70291&type=grpc#Alirzza🇨🇾
