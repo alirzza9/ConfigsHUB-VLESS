@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:47:18.751868+00:00",
+  "generated_at": "2026-11-30T06:53:51.008934+00:00",
   "probe": "https://www.gstatic.com/generate_204",
   "tcp_timeout": 4.0,
   "real_timeout": 8,
@@ -20,8 +20,8 @@
       "dropped_by_cap": 0
     },
     "CH": {
-      "total": 5,
-      "tcp_alive": 5,
+      "total": 6,
+      "tcp_alive": 6,
       "ok": 4,
       "unsupported": 1,
       "dropped_by_cap": 0
@@ -41,9 +41,9 @@
       "dropped_by_cap": 0
     },
     "DE": {
-      "total": 22,
-      "tcp_alive": 22,
-      "ok": 18,
+      "total": 23,
+      "tcp_alive": 23,
+      "ok": 19,
       "unsupported": 1,
       "dropped_by_cap": 0
     },
@@ -62,9 +62,9 @@
       "dropped_by_cap": 0
     },
     "FI": {
-      "total": 3,
-      "tcp_alive": 3,
-      "ok": 3,
+      "total": 4,
+      "tcp_alive": 4,
+      "ok": 4,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
@@ -76,15 +76,15 @@
       "dropped_by_cap": 0
     },
     "GB": {
-      "total": 6,
-      "tcp_alive": 5,
+      "total": 5,
+      "tcp_alive": 2,
       "ok": 1,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "IR": {
-      "total": 13,
-      "tcp_alive": 13,
+      "total": 8,
+      "tcp_alive": 8,
       "ok": 0,
       "unsupported": 7,
       "dropped_by_cap": 0
@@ -104,11 +104,11 @@
       "dropped_by_cap": 0
     },
     "NL": {
-      "total": 58,
-      "tcp_alive": 58,
+      "total": 56,
+      "tcp_alive": 55,
       "ok": 50,
       "unsupported": 0,
-      "dropped_by_cap": 5
+      "dropped_by_cap": 4
     },
     "NZ": {
       "total": 1,
@@ -124,13 +124,6 @@
       "unsupported": 0,
       "dropped_by_cap": 0
     },
-    "RO": {
-      "total": 1,
-      "tcp_alive": 1,
-      "ok": 0,
-      "unsupported": 0,
-      "dropped_by_cap": 0
-    },
     "RU": {
       "total": 5,
       "tcp_alive": 5,
@@ -141,7 +134,7 @@
     "SC": {
       "total": 1,
       "tcp_alive": 1,
-      "ok": 1,
+      "ok": 0,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
@@ -155,14 +148,14 @@
     "UA": {
       "total": 2,
       "tcp_alive": 2,
-      "ok": 1,
+      "ok": 0,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "UNKNOWN": {
-      "total": 22,
-      "tcp_alive": 22,
-      "ok": 22,
+      "total": 26,
+      "tcp_alive": 26,
+      "ok": 26,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
@@ -182,6 +175,6 @@
     }
   },
   "all_ok": 50,
-  "all_dropped_by_cap": 98,
+  "all_dropped_by_cap": 102,
   "unsupported_total": 10
 }
