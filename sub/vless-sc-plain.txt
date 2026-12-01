@@ -1,5 +1,2 @@
-vless://2f5905da-c72a-437e-833b-39d21d0b153a@196.240.5.19:443?mode=auto&path=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=2f5905da.ferrin.uk#Alirzza🇸🇨
-vless://ef99acd0-1bef-4d4a-a79d-d0431a3e32f6@196.240.4.19:443?security=tls&sni=ef99acd0.ferrin.uk&fp=firefox&type=xhttp&mode=auto&packetEncoding=xudp&encryption=none#Alirzza🇸🇨
-vless://ef99acd0-1bef-4d4a-a79d-d0431a3e32f6@196.240.4.19:443?mode=auto&path=%2F&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=ef99acd0.ferrin.uk#Alirzza🇸🇨
-vless://a184841a-15ac-49c1-a8b2-43a3867cd202@45.145.56.39:443?fp=firefox&security=tls&sni=de.omgcloud.ru&type=grpc#Alirzza🇸🇨
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=qq&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b09ce88.vmagnum.win#Alirzza🇸🇨
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.246:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b09ce88.vmagnum.win&alpn=h2&fp=firefox#Alirzza🇸🇨
