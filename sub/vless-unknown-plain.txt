@@ -1,1 +1,1 @@
-vless://71748931-046a-4b26-a61f-81f87950fda5@104.21.6.251:2087?alpn=http%2F1.1%2Ch3%2Ch2&encryption=none&fp=chrome&host=vpn.parsvisit.org&path=%2F&security=tls&sni=vpn.parsvisit.org&type=ws#Alirzza🏁
+vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@141.193.213.21:8443?security=tls&sni=free-server.techsonic.dev&fp=chrome&type=ws&host=free-server.techsonic.dev&path=%2Ffree-server.techsonic.dev#Alirzza🏁

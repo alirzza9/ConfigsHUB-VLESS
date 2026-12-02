@@ -1,2 +1,0 @@
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=qq&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b09ce88.vmagnum.win#Alirzza🇸🇨
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.246:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b09ce88.vmagnum.win&alpn=h2&fp=firefox#Alirzza🇸🇨
