@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:31:13.137821+00:00",
+  "generated_at": "2026-12-06T20:00:02.570201+00:00",
   "probe": "https://www.gstatic.com/generate_204",
   "tcp_timeout": 4.0,
   "real_timeout": 8,
@@ -26,6 +26,13 @@
       "unsupported": 0,
       "dropped_by_cap": 0
     },
+    "CP": {
+      "total": 1,
+      "tcp_alive": 1,
+      "ok": 0,
+      "unsupported": 0,
+      "dropped_by_cap": 0
+    },
     "CY": {
       "total": 1,
       "tcp_alive": 1,
@@ -34,10 +41,10 @@
       "dropped_by_cap": 0
     },
     "DE": {
-      "total": 44,
-      "tcp_alive": 43,
-      "ok": 37,
-      "unsupported": 0,
+      "total": 43,
+      "tcp_alive": 39,
+      "ok": 32,
+      "unsupported": 2,
       "dropped_by_cap": 0
     },
     "ES": {
@@ -48,8 +55,8 @@
       "dropped_by_cap": 0
     },
     "FI": {
-      "total": 7,
-      "tcp_alive": 7,
+      "total": 6,
+      "tcp_alive": 6,
       "ok": 6,
       "unsupported": 0,
       "dropped_by_cap": 0
@@ -62,15 +69,15 @@
       "dropped_by_cap": 0
     },
     "GB": {
-      "total": 4,
+      "total": 6,
       "tcp_alive": 4,
       "ok": 2,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "IR": {
-      "total": 4,
-      "tcp_alive": 2,
+      "total": 5,
+      "tcp_alive": 3,
       "ok": 0,
       "unsupported": 0,
       "dropped_by_cap": 0
@@ -78,14 +85,14 @@
     "KZ": {
       "total": 1,
       "tcp_alive": 1,
-      "ok": 1,
+      "ok": 0,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "NL": {
-      "total": 21,
+      "total": 20,
       "tcp_alive": 19,
-      "ok": 19,
+      "ok": 16,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
@@ -99,13 +106,13 @@
     "RU": {
       "total": 1,
       "tcp_alive": 1,
-      "ok": 1,
+      "ok": 0,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "SC": {
-      "total": 10,
-      "tcp_alive": 10,
+      "total": 9,
+      "tcp_alive": 9,
       "ok": 9,
       "unsupported": 0,
       "dropped_by_cap": 0
@@ -118,21 +125,21 @@
       "dropped_by_cap": 0
     },
     "UNKNOWN": {
-      "total": 5,
-      "tcp_alive": 5,
+      "total": 6,
+      "tcp_alive": 6,
       "ok": 4,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "US": {
-      "total": 20,
-      "tcp_alive": 19,
+      "total": 16,
+      "tcp_alive": 16,
       "ok": 15,
       "unsupported": 0,
       "dropped_by_cap": 0
     }
   },
   "all_ok": 50,
-  "all_dropped_by_cap": 73,
-  "unsupported_total": 0
+  "all_dropped_by_cap": 63,
+  "unsupported_total": 2
 }
