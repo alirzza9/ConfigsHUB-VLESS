@@ -1,2 +1,1 @@
 vless://f536315a-16db-445b-ae94-a1f7617f1d6e@ssospsll.rovfelo.ir:999?encryption=mlkem768x25519plus.native.0rtt.RlIici644BiTPnY7vSLBfozE6rfkraoEKdAkWXyKEhQ&type=xhttp&path=%2Fssl-nobitex.ir&host=ssospsll.rovfelo.ir&mode=auto#%40NamiraConfigs
-vless://e6dfedd7-f394-4ace-9f75-147c19f9543c@rosa.mxpaystore.xyz:8443?encryption=mlkem768x25519plus.native.0rtt.wYHeR7ZiQdzkvcsZ4hMrwgd9TN-5CveTdO1bsNar1kM&host=play.google.com&headerType=http&flow=xtls-rprx-vision#%40NamiraConfigs
