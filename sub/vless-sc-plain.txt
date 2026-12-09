@@ -1,4 +1,5 @@
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#Alirzza🇸🇨
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20113?security=reality&encryption=none&pbk=zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=betmenvpn.store&sid=fcfff30694e4a94b#Alirzza🇸🇨
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#Alirzza🇸🇨
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#Alirzza🇸🇨
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&encryption=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&headerType=none&type=tcp&sni=6d0d3ct.se5.h1clayd.shop&sid=5d790b096b251cd7#Alirzza🇸🇨
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#Alirzza🇸🇨
