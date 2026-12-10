@@ -1,0 +1,1 @@
+vless://106a7dd1-8701-4016-82fb-eb75226390ff@emotionalsupportbrick.space:443?security=reality&encryption=none&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=emotionalsupportbrick.space#Alirzza🇮🇹

@@ -1,3 +1,8 @@
+vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?path=/ws&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=res.plumstatic.com#Alirzza🏁
+vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=upload.plumstatic.com#Alirzza🏁
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Alirzza🏁
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=edge&type=ws&allowInsecure=0&sni=site.check-looks.space#Alirzza🏁
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?security=tls&type=ws&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#Alirzza🏁
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?security=tls&type=ws&host=site.check-looks.space&sni=site.check-looks.space&fp=edge#Alirzza🏁
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?path=/ws&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=res.plumstatic.com#Alirzza🏁
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=/tyxyws#Alirzza🏁
+vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=%2F&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi#Alirzza🏁
