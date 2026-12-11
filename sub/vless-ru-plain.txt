@@ -1,2 +1,4 @@
-vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#Alirzza🇷🇺
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357%3Fed%23Telegram---mehrosaboran&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=d.nehtar.ru#Alirzza🇷🇺
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?security=tls&sni=d.nehtar.ru&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357#Alirzza🇷🇺
+vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?security=tls&sni=it.amplik.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=grpc&serviceName=grpc&mode=gun#Alirzza🇷🇺
+vless://ca416814-a49f-4994-8558-b0475df6b217@95.215.108.39:443?mode=gun&security=reality&encryption=none&pbk=IUDi85KWhVw-DF1KPwp__n3tpCSaGdE2qMbN-5NqyV0&fp=chrome&type=grpc&serviceName=grpc&sni=www.redhat.com&sid=aff2c9d6#Alirzza🇷🇺
