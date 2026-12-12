@@ -1,3 +1,0 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?security=tls&sni=d.nehtar.ru&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357#Alirzza🇷🇺
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357%3Fed%23Telegram---mehrosaboran&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=d.nehtar.ru#Alirzza🇷🇺
-vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#Alirzza🇷🇺
