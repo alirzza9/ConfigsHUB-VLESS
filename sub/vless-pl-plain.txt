@@ -1,1 +1,2 @@
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Alirzza🇵🇱
+vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=1&fp=firefox&type=grpc&allowInsecure=1&sni=pl2.omgcloud.ru#Alirzza🇵🇱

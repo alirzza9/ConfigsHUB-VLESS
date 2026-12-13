@@ -10,13 +10,29 @@
     "ir8.node.check-host.net"
   ],
   "results": {
-    "149.40.57.135:52014": {
-      "host": "149.40.57.135:52014",
+    "18.144.176.31:443": {
+      "host": "18.144.176.31:443",
       "ok": false,
       "error": "HTTP Error 429: Too Many Requests"
     },
-    "67.220.73.204:16016": {
-      "host": "67.220.73.204:16016",
+    "38.145.220.193:443": {
+      "host": "38.145.220.193:443",
+      "ok": false,
+      "good": 1,
+      "of": 8,
+      "times": {
+        "ir1.node.check-host.net": null,
+        "ir2.node.check-host.net": null,
+        "ir3.node.check-host.net": null,
+        "ir4.node.check-host.net": null,
+        "ir5.node.check-host.net": null,
+        "ir6.node.check-host.net": 0.223319,
+        "ir7.node.check-host.net": null,
+        "ir8.node.check-host.net": null
+      }
+    },
+    "207.244.243.12:443": {
+      "host": "207.244.243.12:443",
       "ok": false,
       "good": 0,
       "of": 8,
@@ -31,8 +47,8 @@
         "ir8.node.check-host.net": null
       }
     },
-    "207.244.243.12:443": {
-      "host": "207.244.243.12:443",
+    "38.83.114.83:52014": {
+      "host": "38.83.114.83:52014",
       "ok": false,
       "good": 0,
       "of": 8,
@@ -63,38 +79,6 @@
         "ir8.node.check-host.net": null
       }
     },
-    "45.144.112.55:443": {
-      "host": "45.144.112.55:443",
-      "ok": false,
-      "good": 1,
-      "of": 8,
-      "times": {
-        "ir1.node.check-host.net": null,
-        "ir2.node.check-host.net": null,
-        "ir3.node.check-host.net": null,
-        "ir4.node.check-host.net": null,
-        "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": 0.165209,
-        "ir7.node.check-host.net": null,
-        "ir8.node.check-host.net": null
-      }
-    },
-    "38.83.114.83:52014": {
-      "host": "38.83.114.83:52014",
-      "ok": false,
-      "good": 0,
-      "of": 8,
-      "times": {
-        "ir1.node.check-host.net": null,
-        "ir2.node.check-host.net": null,
-        "ir3.node.check-host.net": null,
-        "ir4.node.check-host.net": null,
-        "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": null,
-        "ir7.node.check-host.net": null,
-        "ir8.node.check-host.net": null
-      }
-    },
     "38.121.43.102:52014": {
       "host": "38.121.43.102:52014",
       "ok": false,
@@ -111,40 +95,8 @@
         "ir8.node.check-host.net": null
       }
     },
-    "38.145.220.193:443": {
-      "host": "38.145.220.193:443",
-      "ok": false,
-      "good": 1,
-      "of": 8,
-      "times": {
-        "ir1.node.check-host.net": null,
-        "ir2.node.check-host.net": null,
-        "ir3.node.check-host.net": null,
-        "ir4.node.check-host.net": null,
-        "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": 0.227425,
-        "ir7.node.check-host.net": null,
-        "ir8.node.check-host.net": null
-      }
-    },
-    "195.123.240.65:443": {
-      "host": "195.123.240.65:443",
-      "ok": false,
-      "good": 1,
-      "of": 8,
-      "times": {
-        "ir1.node.check-host.net": null,
-        "ir2.node.check-host.net": null,
-        "ir3.node.check-host.net": null,
-        "ir4.node.check-host.net": null,
-        "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": 0.227652,
-        "ir7.node.check-host.net": null,
-        "ir8.node.check-host.net": null
-      }
-    },
-    "18.144.176.31:443": {
-      "host": "18.144.176.31:443",
+    "67.220.73.204:16016": {
+      "host": "67.220.73.204:16016",
       "ok": false,
       "good": 0,
       "of": 8,
@@ -159,8 +111,24 @@
         "ir8.node.check-host.net": null
       }
     },
-    "83.147.18.3:443": {
-      "host": "83.147.18.3:443",
+    "149.40.57.135:52014": {
+      "host": "149.40.57.135:52014",
+      "ok": false,
+      "good": 1,
+      "of": 8,
+      "times": {
+        "ir1.node.check-host.net": null,
+        "ir2.node.check-host.net": null,
+        "ir3.node.check-host.net": null,
+        "ir4.node.check-host.net": null,
+        "ir5.node.check-host.net": null,
+        "ir6.node.check-host.net": 0.182712,
+        "ir7.node.check-host.net": null,
+        "ir8.node.check-host.net": null
+      }
+    },
+    "103.137.215.121:443": {
+      "host": "103.137.215.121:443",
       "ok": false,
       "good": 0,
       "of": 8,
@@ -175,20 +143,20 @@
         "ir8.node.check-host.net": null
       }
     },
-    "51.158.206.34:23576": {
-      "host": "51.158.206.34:23576",
-      "ok": true,
-      "good": 7,
+    "45.144.112.55:443": {
+      "host": "45.144.112.55:443",
+      "ok": false,
+      "good": 1,
       "of": 8,
       "times": {
-        "ir1.node.check-host.net": 0.099551,
-        "ir2.node.check-host.net": 0.089079,
-        "ir3.node.check-host.net": 0.093946,
-        "ir4.node.check-host.net": 0.098479,
-        "ir5.node.check-host.net": 0.086995,
-        "ir6.node.check-host.net": null,
-        "ir7.node.check-host.net": 0.089295,
-        "ir8.node.check-host.net": 0.090274
+        "ir1.node.check-host.net": null,
+        "ir2.node.check-host.net": null,
+        "ir3.node.check-host.net": null,
+        "ir4.node.check-host.net": null,
+        "ir5.node.check-host.net": null,
+        "ir6.node.check-host.net": 0.163072,
+        "ir7.node.check-host.net": null,
+        "ir8.node.check-host.net": null
       }
     },
     "51.158.206.26:23576": {
@@ -197,14 +165,14 @@
       "good": 7,
       "of": 8,
       "times": {
-        "ir1.node.check-host.net": 0.096608,
-        "ir2.node.check-host.net": 0.089491,
-        "ir3.node.check-host.net": 0.092609,
-        "ir4.node.check-host.net": 0.095992,
-        "ir5.node.check-host.net": 0.081307,
+        "ir1.node.check-host.net": 0.094423,
+        "ir2.node.check-host.net": 0.092132,
+        "ir3.node.check-host.net": 0.095249,
+        "ir4.node.check-host.net": 0.095286,
+        "ir5.node.check-host.net": 0.084545,
         "ir6.node.check-host.net": null,
-        "ir7.node.check-host.net": 0.084125,
-        "ir8.node.check-host.net": 0.095926
+        "ir7.node.check-host.net": 0.074973,
+        "ir8.node.check-host.net": 0.090593
       }
     },
     "62.210.91.2:23576": {
@@ -213,18 +181,34 @@
       "good": 7,
       "of": 8,
       "times": {
-        "ir1.node.check-host.net": 0.104759,
-        "ir2.node.check-host.net": 0.086749,
-        "ir3.node.check-host.net": 0.124136,
-        "ir4.node.check-host.net": 0.107857,
-        "ir5.node.check-host.net": 0.098649,
+        "ir1.node.check-host.net": 0.099017,
+        "ir2.node.check-host.net": 0.080034,
+        "ir3.node.check-host.net": 0.098262,
+        "ir4.node.check-host.net": 0.107459,
+        "ir5.node.check-host.net": 0.108357,
         "ir6.node.check-host.net": null,
-        "ir7.node.check-host.net": 0.099698,
-        "ir8.node.check-host.net": 0.087864
+        "ir7.node.check-host.net": 0.098268,
+        "ir8.node.check-host.net": 0.095058
       }
     },
-    "185.121.179.122:443": {
-      "host": "185.121.179.122:443",
+    "51.158.206.34:23576": {
+      "host": "51.158.206.34:23576",
+      "ok": true,
+      "good": 7,
+      "of": 8,
+      "times": {
+        "ir1.node.check-host.net": 0.100303,
+        "ir2.node.check-host.net": 0.10531,
+        "ir3.node.check-host.net": 0.101653,
+        "ir4.node.check-host.net": 0.107211,
+        "ir5.node.check-host.net": 0.084978,
+        "ir6.node.check-host.net": null,
+        "ir7.node.check-host.net": 0.083186,
+        "ir8.node.check-host.net": 0.096655
+      }
+    },
+    "104.164.82.74:443": {
+      "host": "104.164.82.74:443",
       "ok": false,
       "good": 1,
       "of": 8,
@@ -234,57 +218,25 @@
         "ir3.node.check-host.net": null,
         "ir4.node.check-host.net": null,
         "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": 0.096243,
+        "ir6.node.check-host.net": 0.090457,
         "ir7.node.check-host.net": null,
         "ir8.node.check-host.net": null
       }
     },
-    "83.243.86.209:8443": {
-      "host": "83.243.86.209:8443",
-      "ok": false,
-      "good": 1,
+    "edge.bookmai.com:443": {
+      "host": "edge.bookmai.com:443",
+      "ok": true,
+      "good": 8,
       "of": 8,
       "times": {
-        "ir1.node.check-host.net": null,
-        "ir2.node.check-host.net": null,
-        "ir3.node.check-host.net": null,
-        "ir4.node.check-host.net": null,
-        "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": 0.094096,
-        "ir7.node.check-host.net": null,
-        "ir8.node.check-host.net": null
-      }
-    },
-    "72.57.78.170:443": {
-      "host": "72.57.78.170:443",
-      "ok": false,
-      "good": 1,
-      "of": 8,
-      "times": {
-        "ir1.node.check-host.net": null,
-        "ir2.node.check-host.net": null,
-        "ir3.node.check-host.net": null,
-        "ir4.node.check-host.net": null,
-        "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": 0.084328,
-        "ir7.node.check-host.net": null,
-        "ir8.node.check-host.net": null
-      }
-    },
-    "83.243.86.217:8443": {
-      "host": "83.243.86.217:8443",
-      "ok": false,
-      "good": 1,
-      "of": 8,
-      "times": {
-        "ir1.node.check-host.net": null,
-        "ir2.node.check-host.net": null,
-        "ir3.node.check-host.net": null,
-        "ir4.node.check-host.net": null,
-        "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": 0.090751,
-        "ir7.node.check-host.net": null,
-        "ir8.node.check-host.net": null
+        "ir1.node.check-host.net": 0.098862,
+        "ir2.node.check-host.net": 0.097539,
+        "ir3.node.check-host.net": 0.097573,
+        "ir4.node.check-host.net": 0.111336,
+        "ir5.node.check-host.net": 0.0874239999999999,
+        "ir6.node.check-host.net": 0.098886,
+        "ir7.node.check-host.net": 0.093368,
+        "ir8.node.check-host.net": 0.087054
       }
     },
     "51.77.217.70:2053": {
@@ -303,6 +255,38 @@
         "ir8.node.check-host.net": null
       }
     },
+    "62.210.91.10:23576": {
+      "host": "62.210.91.10:23576",
+      "ok": true,
+      "good": 7,
+      "of": 8,
+      "times": {
+        "ir1.node.check-host.net": 0.091931,
+        "ir2.node.check-host.net": 0.084922,
+        "ir3.node.check-host.net": 0.115711,
+        "ir4.node.check-host.net": 0.105061,
+        "ir5.node.check-host.net": 0.096424,
+        "ir6.node.check-host.net": null,
+        "ir7.node.check-host.net": 0.087135,
+        "ir8.node.check-host.net": 0.091446
+      }
+    },
+    "9.247.23.209:443": {
+      "host": "9.247.23.209:443",
+      "ok": false,
+      "good": 1,
+      "of": 8,
+      "times": {
+        "ir1.node.check-host.net": null,
+        "ir2.node.check-host.net": null,
+        "ir3.node.check-host.net": null,
+        "ir4.node.check-host.net": null,
+        "ir5.node.check-host.net": null,
+        "ir6.node.check-host.net": 0.095349,
+        "ir7.node.check-host.net": null,
+        "ir8.node.check-host.net": null
+      }
+    },
     "135.126.21.141:47443": {
       "host": "135.126.21.141:47443",
       "ok": false,
@@ -314,13 +298,29 @@
         "ir3.node.check-host.net": null,
         "ir4.node.check-host.net": null,
         "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": 0.094554,
+        "ir6.node.check-host.net": 0.0957249999999999,
         "ir7.node.check-host.net": null,
         "ir8.node.check-host.net": null
       }
     },
-    "104.164.82.74:443": {
-      "host": "104.164.82.74:443",
+    "163.245.42.56:443": {
+      "host": "163.245.42.56:443",
+      "ok": true,
+      "good": 8,
+      "of": 8,
+      "times": {
+        "ir1.node.check-host.net": 0.091313,
+        "ir2.node.check-host.net": 0.088788,
+        "ir3.node.check-host.net": 0.103662,
+        "ir4.node.check-host.net": 0.110237,
+        "ir5.node.check-host.net": 0.077695,
+        "ir6.node.check-host.net": 0.098926,
+        "ir7.node.check-host.net": 0.086532,
+        "ir8.node.check-host.net": 0.086984
+      }
+    },
+    "72.57.78.170:443": {
+      "host": "72.57.78.170:443",
       "ok": false,
       "good": 1,
       "of": 8,
@@ -330,41 +330,41 @@
         "ir3.node.check-host.net": null,
         "ir4.node.check-host.net": null,
         "ir5.node.check-host.net": null,
-        "ir6.node.check-host.net": 0.097991,
+        "ir6.node.check-host.net": 0.089039,
         "ir7.node.check-host.net": null,
         "ir8.node.check-host.net": null
       }
     },
-    "62.210.91.10:23576": {
-      "host": "62.210.91.10:23576",
-      "ok": true,
-      "good": 7,
-      "of": 8,
-      "times": {
-        "ir1.node.check-host.net": 0.10461,
-        "ir2.node.check-host.net": 0.095227,
-        "ir3.node.check-host.net": 0.113844,
-        "ir4.node.check-host.net": 0.110886,
-        "ir5.node.check-host.net": 0.100295,
-        "ir6.node.check-host.net": null,
-        "ir7.node.check-host.net": 0.101951,
-        "ir8.node.check-host.net": 0.087033
-      }
-    },
-    "163.245.42.56:443": {
-      "host": "163.245.42.56:443",
+    "82.24.142.18:8443": {
+      "host": "82.24.142.18:8443",
       "ok": true,
       "good": 8,
       "of": 8,
       "times": {
-        "ir1.node.check-host.net": 0.091032,
-        "ir2.node.check-host.net": 0.086871,
-        "ir3.node.check-host.net": 0.09596,
-        "ir4.node.check-host.net": 0.107019,
-        "ir5.node.check-host.net": 0.087211,
-        "ir6.node.check-host.net": 0.093489,
-        "ir7.node.check-host.net": 0.093313,
-        "ir8.node.check-host.net": 0.090059
+        "ir1.node.check-host.net": 0.089718,
+        "ir2.node.check-host.net": 0.090073,
+        "ir3.node.check-host.net": 0.101984,
+        "ir4.node.check-host.net": 0.109208,
+        "ir5.node.check-host.net": 0.087109,
+        "ir6.node.check-host.net": 0.095276,
+        "ir7.node.check-host.net": 0.086661,
+        "ir8.node.check-host.net": 0.097608
+      }
+    },
+    "149.88.106.72:52014": {
+      "host": "149.88.106.72:52014",
+      "ok": false,
+      "good": 0,
+      "of": 8,
+      "times": {
+        "ir1.node.check-host.net": null,
+        "ir2.node.check-host.net": null,
+        "ir3.node.check-host.net": null,
+        "ir4.node.check-host.net": null,
+        "ir5.node.check-host.net": null,
+        "ir6.node.check-host.net": null,
+        "ir7.node.check-host.net": null,
+        "ir8.node.check-host.net": null
       }
     }
   }
