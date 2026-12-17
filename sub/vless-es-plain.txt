@@ -1,1 +1,2 @@
 vless://43948542-5c01-4fc3-bf42-e339e9ca3fbe@2.27.27.33:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E&host=pimg.mycdn.me&type=xhttp&sni=pimg.mycdn.me#Alirzza🇪🇸
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&host=cloudflare.com#Alirzza🇪🇸
