@@ -1,2 +1,0 @@
-vless://5689463c-4137-4bab-9831-cb33b06aba3e@5.83.134.143:884?encryption=mlkem768x25519plus.native.0rtt.KP91TJ39Lnzii0K-pMi-7yfo7K8zWoZIXqUEZy-xuSA&host=tgju.org&headerType=http&flow=xtls-rprx-vision#%F0%9F%87%B3%F0%9F%87%B1%20%40NamiraConfigs
-vless://c297349a-02e0-435e-99e9-d6364cba6afd@leviko-tr0870.shopingggg.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http#%F0%9F%87%B9%F0%9F%87%B7%20%40NamiraConfigs
