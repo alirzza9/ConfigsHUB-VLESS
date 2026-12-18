@@ -1,11 +1,18 @@
 {
-  "generated_at": "2026-12-18T00:17:09.935453+00:00",
+  "generated_at": "2026-12-18T09:16:02.730137+00:00",
   "probe": "https://www.gstatic.com/generate_204",
   "tcp_timeout": 4.0,
   "real_timeout": 8,
   "cap": 50,
   "countries": {
     "AL": {
+      "total": 1,
+      "tcp_alive": 1,
+      "ok": 1,
+      "unsupported": 0,
+      "dropped_by_cap": 0
+    },
+    "BE": {
       "total": 1,
       "tcp_alive": 1,
       "ok": 1,
@@ -22,29 +29,22 @@
     "CH": {
       "total": 3,
       "tcp_alive": 3,
-      "ok": 3,
+      "ok": 2,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "CP": {
-      "total": 4,
+      "total": 2,
       "tcp_alive": 2,
       "ok": 0,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
     "DE": {
-      "total": 24,
-      "tcp_alive": 22,
-      "ok": 20,
+      "total": 30,
+      "tcp_alive": 28,
+      "ok": 22,
       "unsupported": 1,
-      "dropped_by_cap": 0
-    },
-    "EE": {
-      "total": 1,
-      "tcp_alive": 0,
-      "ok": 0,
-      "unsupported": 0,
       "dropped_by_cap": 0
     },
     "ES": {
@@ -55,10 +55,10 @@
       "dropped_by_cap": 0
     },
     "FI": {
-      "total": 7,
-      "tcp_alive": 7,
+      "total": 5,
+      "tcp_alive": 5,
       "ok": 5,
-      "unsupported": 2,
+      "unsupported": 0,
       "dropped_by_cap": 0
     },
     "FR": {
@@ -69,8 +69,8 @@
       "dropped_by_cap": 0
     },
     "GB": {
-      "total": 8,
-      "tcp_alive": 6,
+      "total": 7,
+      "tcp_alive": 5,
       "ok": 4,
       "unsupported": 0,
       "dropped_by_cap": 0
@@ -90,9 +90,9 @@
       "dropped_by_cap": 0
     },
     "IR": {
-      "total": 1,
-      "tcp_alive": 1,
-      "ok": 0,
+      "total": 2,
+      "tcp_alive": 2,
+      "ok": 1,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
@@ -111,9 +111,9 @@
       "dropped_by_cap": 0
     },
     "NL": {
-      "total": 30,
+      "total": 29,
       "tcp_alive": 29,
-      "ok": 25,
+      "ok": 27,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
@@ -124,10 +124,17 @@
       "unsupported": 0,
       "dropped_by_cap": 0
     },
+    "RU": {
+      "total": 1,
+      "tcp_alive": 1,
+      "ok": 1,
+      "unsupported": 0,
+      "dropped_by_cap": 0
+    },
     "SC": {
-      "total": 2,
-      "tcp_alive": 2,
-      "ok": 2,
+      "total": 4,
+      "tcp_alive": 4,
+      "ok": 4,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
@@ -141,7 +148,7 @@
     "SG": {
       "total": 3,
       "tcp_alive": 3,
-      "ok": 2,
+      "ok": 3,
       "unsupported": 0,
       "dropped_by_cap": 0
     },
@@ -160,21 +167,21 @@
       "dropped_by_cap": 0
     },
     "UNKNOWN": {
-      "total": 14,
-      "tcp_alive": 14,
-      "ok": 14,
-      "unsupported": 0,
+      "total": 18,
+      "tcp_alive": 18,
+      "ok": 16,
+      "unsupported": 1,
       "dropped_by_cap": 0
     },
     "US": {
-      "total": 31,
-      "tcp_alive": 31,
-      "ok": 26,
+      "total": 29,
+      "tcp_alive": 29,
+      "ok": 25,
       "unsupported": 1,
       "dropped_by_cap": 0
     }
   },
   "all_ok": 50,
-  "all_dropped_by_cap": 88,
-  "unsupported_total": 4
+  "all_dropped_by_cap": 98,
+  "unsupported_total": 3
 }
